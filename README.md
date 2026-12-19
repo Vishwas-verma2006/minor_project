@@ -13,7 +13,7 @@ pip install streamlit pandas scikit-learn joblib
 Start the Streamlit application:
 
 ```bash
-streamlit run placement_pro.py
+streamlit run minor_pro.py
 ```
 
 The application uses the trained model stored in `placement_predictor.joblib`.
@@ -22,7 +22,7 @@ The application uses the trained model stored in `placement_predictor.joblib`.
 
 ## Project Files
 
-- `placement_pro.py` — Streamlit web application for placement predictions
+- `minor_pro.py` — Streamlit web application for placement predictions
 - `placement_predictor.joblib` — Saved trained scikit-learn classification model
 
 ## Model Information
