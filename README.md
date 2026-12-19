@@ -18,7 +18,7 @@ streamlit run minor_pro.py
 
 The application uses the trained model stored in `placement_predictor.joblib`.
 
-> The current application contains a machine-specific model path in `placement_pro.py`. Before running it on another computer, update that path to the local repository file, for example: `joblib.load("placement_predictor.joblib")`.
+> The current application contains a machine-specific model path in `minor_pro.py`. Before running it on another computer, update that path to the local repository file, for example: `joblib.load("placement_predictor.joblib")`.
 
 ## Project Files
 
